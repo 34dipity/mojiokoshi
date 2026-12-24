@@ -6,7 +6,7 @@ title: Mojiokoshi
 progress UI, powered by [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
 and NVIDIA CUDA. It runs entirely on your own machine — your audio never leaves it.
 
-[View on GitHub](https://github.com/P4suta/mojiokoshi){: .btn }
+[View on GitHub](https://github.com/34dipity/mojiokoshi){: .btn }
 
 ## Highlights
 
@@ -23,7 +23,7 @@ Requires [Docker](https://docs.docker.com/get-docker/) and, for GPU acceleration
 the [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html).
 
 ```bash
-git clone https://github.com/P4suta/mojiokoshi.git
+git clone https://github.com/34dipity/mojiokoshi.git
 cd mojiokoshi
 docker compose up
 ```
@@ -46,5 +46,5 @@ are fast. No host-side Python or Node is needed — everything runs in container
 ## Learn more
 
 - [Usage and development](usage.md) — configuration, development, troubleshooting
-- [Report an issue](https://github.com/P4suta/mojiokoshi/issues)
-- [License](https://github.com/P4suta/mojiokoshi/blob/main/LICENSE) — MIT
+- [Report an issue](https://github.com/34dipity/mojiokoshi/issues)
+- [License](https://github.com/34dipity/mojiokoshi/blob/main/LICENSE) — MIT
