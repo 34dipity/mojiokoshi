@@ -18,7 +18,7 @@ Local audio transcription tool with real-time progress display, powered by [fast
 The Compose setup requires [Docker](https://docs.docker.com/get-docker/), an NVIDIA GPU and driver, and the [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html).
 
 ```bash
-git clone https://github.com/P4suta/mojiokoshi.git
+git clone https://github.com/34dipity/mojiokoshi.git
 cd mojiokoshi
 docker compose -f compose.yaml up --build
 ```

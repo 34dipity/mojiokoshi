@@ -107,7 +107,7 @@ ARG VCS_REF=dev
 ARG VERSION=0.1.0
 LABEL org.opencontainers.image.title="mojiokoshi" \
       org.opencontainers.image.description="Audio transcription tool powered by faster-whisper" \
-      org.opencontainers.image.source="https://github.com/P4suta/mojiokoshi" \
+      org.opencontainers.image.source="https://github.com/34dipity/mojiokoshi" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.revision="${VCS_REF}" \
       org.opencontainers.image.version="${VERSION}"
@@ -170,4 +170,4 @@ CMD ["mojiokoshi"]
 FROM runtime AS dev
 USER root
 COPY --from=uv /uv /uvx /usr/local/bin/
-USER app
+USER 10001

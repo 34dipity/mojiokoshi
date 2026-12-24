@@ -7,7 +7,7 @@ Transcribe local audio in a browser with faster-whisper, live progress, and down
 The Compose setup requires Docker, an NVIDIA GPU, its driver, and the NVIDIA Container Toolkit.
 
 ```sh
-git clone https://github.com/P4suta/mojiokoshi.git
+git clone https://github.com/34dipity/mojiokoshi.git
 cd mojiokoshi
 docker compose -f compose.yaml up --build
 ```
